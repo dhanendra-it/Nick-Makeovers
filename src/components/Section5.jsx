@@ -1,6 +1,6 @@
-import img1 from "../../assets/sec-5-1.jpg";
-import img2 from "../../assets/sec-5-2.jpg";
-import img3 from "../../assets/sec-5-3.jpg";
+import img1 from "../../src/assets/sec-5-1.jpg";
+import img2 from "../../src/assets/sec-5-2.jpg";
+import img3 from "../../src/assets/sec-5-3.jpg";
 
 const GallerySection = () => {
   const images = [img1, img2, img3];
