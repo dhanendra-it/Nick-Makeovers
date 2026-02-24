@@ -1,53 +1,51 @@
-import React from 'react'
+import React from "react";
+
+import img1 from "../../assets/mainSliderImages/1.avif";
+import img2 from "../../assets/mainSliderImages/2.avif";
+import img3 from "../../assets/mainSliderImages/3.avif";
+import img4 from "../../assets/mainSliderImages/4.avif";
+
+import img11 from "../../assets/mainSliderImages/11.avif";
+import img12 from "../../assets/mainSliderImages/12.avif";
+import img13 from "../../assets/mainSliderImages/13.avif";
+import img14 from "../../assets/mainSliderImages/14.avif";
 
 const RightHero = () => {
-    const slider1 = [
-    "../../src/assets/mainSliderImages/1.avif",
-    "../../src/assets/mainSliderImages/2.avif",
-    "../../src/assets/mainSliderImages/3.avif",
-    "../../src/assets/mainSliderImages/4.avif",
-    
-  ];
+  const slider1 = [img1, img2, img3, img4];
+  const slider2 = [img11, img12, img13, img14];
 
-  const slider2 = [
-    "../../src/assets/mainSliderImages/11.avif",
-    "../../src/assets/mainSliderImages/12.avif",
-    "../../src/assets/mainSliderImages/13.avif",
-    "../../src/assets/mainSliderImages/14.avif",
-  ];
   return (
-    <div className="w-1/2 flex gap-1 overflow-hidden px-6">
+    <div className="w-1/2 hidden md:flex gap-4 overflow-hidden px-6">
 
-        {/* UP */}
-        <div className="w-1/2 h-full overflow-hidden relative">
-          <div className="absolute animate-[var(--animate-scroll-up)]">
-            {[...slider1, ...slider1].map((img, i) => (
-              <img
-                key={i}
-                src={img}
-                alt=""
-                className="w-full h-100 object-cover mb-6 rounded-xl"
-              />
-            ))}
-          </div>
+      {/* UP SCROLL */}
+      <div className="w-1/2 h-full overflow-hidden relative">
+        <div className="absolute animate-scroll-up">
+          {[...slider1, ...slider1].map((img, i) => (
+            <img
+              key={i}
+              src={img}
+              alt=""
+              className="w-full h-72 object-cover mb-6 rounded-2xl"
+            />
+          ))}
         </div>
-
-        {/* DOWN */}
-        <div className="w-1/2 h-full overflow-hidden relative ">
-          <div className="absolute animate-[var(--animate-scroll-down)]">
-            {[...slider2, ...slider2].map((img, i) => (
-              <img
-                key={i}
-                src={img}
-                alt=""
-                className="w-full h-100 object-cover mb-6  rounded-xl"
-              />
-            ))}
-          </div>
-        </div>
-
       </div>
-  )
-}
 
-export default RightHero
+      {/* DOWN SCROLL */}
+      <div className="w-1/2 h-full overflow-hidden relative">
+        <div className="absolute animate-scroll-down">
+          {[...slider2, ...slider2].map((img, i) => (
+            <img
+              key={i}
+              src={img}
+              alt=""
+              className="w-full h-72 object-cover mb-6 rounded-2xl"
+            />
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+};
+
+export default RightHero;
